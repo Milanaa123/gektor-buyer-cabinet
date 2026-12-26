@@ -1,8 +1,0 @@
-node_modules/
-.DS_Store
-.vscode/
-.env*
-*.log
-coverage/
-playwright-report/
-test-results/
